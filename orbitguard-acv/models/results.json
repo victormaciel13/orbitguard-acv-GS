@@ -1,0 +1,18 @@
+{
+  "OrbitNetS": {
+    "test_accuracy": 0.10666666666666667,
+    "best_val_accuracy": 0.13333333333333333,
+    "parameters": 2193674,
+    "epochs_trained": 8
+  },
+  "OrbitNetD": {
+    "test_accuracy": 0.10666666666666667,
+    "best_val_accuracy": 0.13333333333333333,
+    "parameters": 7974186,
+    "epochs_trained": 17
+  },
+  "meta_88_atingida": {
+    "OrbitNetS": false,
+    "OrbitNetD": false
+  }
+}

@@ -1,0 +1,27 @@
+# Dataset (não versionar — arquivos grandes)
+data/
+*.zip
+
+# Pesos dos modelos (opcional — versionar apenas o melhor)
+# models/*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Ambientes virtuais
+venv/
+.env/
+env/
+
+# Kaggle API key
+.kaggle/
+
+# Sistema
+.DS_Store
+Thumbs.db
